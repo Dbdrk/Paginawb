@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Iniciar Sesión - G y C Aceites y Lubricantes</title>
+  <link rel="stylesheet" type="text/css" href="GYCIYR.css">
+</head>
+<body class="auth-body">
+
+  <nav class="auth-nav">
+    <div class="auth-logo">
+      <img src="AYLGYC.JPEG" alt="GyC Logo">
+      <span>GyC</span>
+    </div>
+    <ul>
+      <li><a href="index.html">Volver al Inicio</a></li>
+      <li><a href="REGISTROGYC.html" class="btn-destacado">Registrarse</a></li>
+    </ul>
+  </nav>
+
+  <div class="auth-contenedor">
+    <form id="form-login" class="auth-form">
+      <h2>Iniciar Sesión</h2>
+      
+      <div id="mensaje-login" class="mensaje-error"></div>
+
+      <div class="campo">
+        <label for="login-email">Correo Electrónico</label>
+        <input type="email" id="login-email" placeholder="ejemplo@correo.com" required>
+      </div>
+
+      <div class="campo">
+        <label for="login-pass">Contraseña</label>
+        <input type="password" id="login-pass" placeholder="Ingresa tu contraseña" required>
+      </div>
+
+      <button type="submit" class="btn-auth">Entrar</button>
+      
+      <p class="auth-enlace">¿No tienes cuenta? <a href="REGISTROGYC.html">Regístrate aquí</a></p>
+    </form>
+  </div>
+
+  <script src="INICIOSSN.js"></script>
+</body>
+</html>

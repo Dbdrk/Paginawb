@@ -1,0 +1,2168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>G y C - Aceites y Lubricantes</title>
+  <link rel="stylesheet" type="text/css" href="AYLGYCC.css">
+</head>
+<body>
+
+  <!-- PANTALLA DE TRANSICIÓN DE NAVEGACIÓN -->
+  <div id="pantalla-transicion" class="pantalla-transicion">
+    <div class="transicion-contenido">
+      <img src="AYLGYC.JPEG" alt="G y C Aceites y Lubricantes" class="logo-transicion">
+      <div class="spinner-cargando"></div>
+      <p id="texto-transicion">Cargando productos...</p>
+    </div>
+  </div>
+
+  <div class="barra-envios">
+    <p>ENVÍOS A TODO DURANGO | COMPRA SEGURA</p>
+  </div>
+
+  <header>
+    <div class="header-logo">
+      <img src="AYLGYC.JPEG" alt="G y C Aceites y Lubricantes">
+      <span class="logo-texto">GyC</span>
+    </div>
+    <div>
+      <form id="form-buscador">
+        <input type="search" id="input-buscar" placeholder="Buscar aceite, grasa, aditivo...">
+        <button type="submit">Buscar</button>
+      </form>
+    </div>
+    <div>
+      <a href="INICIODESESION.html">Iniciar Sesión</a>
+      <a href="https://wa.me/526181179495?text=Hola,%20quisiera%20agendar%20una%20cita%20para%20cambio%20de%20aceite%20o%20servicio" target="_blank" class="btn-agendar-header">Agendar Cita 📅</a>
+      <a href="#" id="btn-abrir-carrito">Carrito (<span id="contador-carrito">0</span>)</a>
+    </div>
+  </header>
+
+  <nav>
+    <ul id="menu-categorias">
+      <li><a href="#" data-categoria="aceite">Aceites de Motor</a></li>
+      <li><a href="#" data-categoria="grasa">Grasas y Lubricantes</a></li>
+      <li><a href="#" data-categoria="anticongelante">Anticongelantes</a></li>
+      <li><a href="#" data-categoria="frenos">Líquido de Frenos</a></li>
+      <li><a href="#" data-categoria="transmision">Transmisión y Dirección Hidráulica</a></li>
+      <li><a href="#" data-categoria="aditivo">Aditivos</a></li>
+      <li><a href="#" data-categoria="carboclean">Químicos Automotrices</a></li>
+      <li><a href="#" data-categoria="moto">Motos</a></li>
+      <li><a href="#" data-categoria="abrazadera">Accesorios</a></li>
+      <li><a href="https://wa.me/526181179495?text=Hola,%20quisiera%20agendar%20una%20cita%20para%20servicio" target="_blank" class="btn-agendar-menu">Agendar Cita 📅</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <h1>G y C - Aceites y LUBRICANTES</h1>
+
+    <!-- BOTÓN DE REGRESAR AL INICIO -->
+    <div id="contenedor-regresar" style="display: none; margin-bottom: 20px;">
+      <button id="btn-regresar-inicio" class="btn-regresar">
+        &#8592; Regresar a todos los productos
+      </button>
+    </div>
+
+    <section class="seccion-carrusel" id="seccion-carrusel">
+      <div class="carrusel-contenedor">
+        <button id="btn-anterior" class="btn-flecha">&#10094;</button>
+        <div class="carrusel-pantalla">
+          <div id="slide-texto" class="slide-texto">Promociones Especiales</div>
+        </div>
+        <button id="btn-siguiente" class="btn-flecha">&#10095;</button>
+      </div>
+      <div id="carrusel-puntos" class="carrusel-puntos"></div>
+    </section>
+
+    <section>
+      <h3 id="titulo-catalogo">Nuestros Productos</h3>
+      <div class="productos-grid" id="productos-grid">
+
+        <!-- ACEITES SEMISINTÉTICOS -->
+        <div class="producto-card" data-nombre="aceite semisintetico mobil 5w30 10w30 10w40" data-categoria="aceite">
+          <h4>Mobil Semisintético 5W30/10W30/10W40</h4>
+          <p class="producto-desc">Aceite semisintético para motor de excelente protección.</p>
+          <span class="producto-precio">$145.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="1" data-nombre="Mobil Semi 5W30/10W30/10W40" data-precio="145">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Mobil Semi 5W30/10W30/10W40" data-precio="145">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="aceite semisintetico mobil 15w40 20w50" data-categoria="aceite">
+          <h4>Mobil Semisintético 15W40/20W50</h4>
+          <p class="producto-desc">Protección constante para motores de alto kilometraje.</p>
+          <span class="producto-precio">$185.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="2" data-nombre="Mobil Semi 15W40/20W50" data-precio="185">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Mobil Semi 15W40/20W50" data-precio="185">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="aceite semisintetico akron 5w30" data-categoria="aceite">
+          <h4>Akron Semisintético 5W30</h4>
+          <p class="producto-desc">Alto rendimiento para el uso diario del motor.</p>
+          <span class="producto-precio">$145.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="3" data-nombre="Akron Semi 5W30" data-precio="145">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Akron Semi 5W30" data-precio="145">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="aceite semisintetico akron 10w30 15w40 20w50" data-categoria="aceite">
+          <h4>Akron Semisintético 10W30/15W40/20W50</h4>
+          <p class="producto-desc">Lubricante multitrabajo para máxima durabilidad.</p>
+          <span class="producto-precio">$130.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="4" data-nombre="Akron Semi 10W30/15W40/20W50" data-precio="130">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Akron Semi 10W30/15W40/20W50" data-precio="130">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="aceite semisintetico akron 25w50" data-categoria="aceite">
+          <h4>Akron Semisintético 25W50</h4>
+          <p class="producto-desc">Viscosidad pesada para alto desgaste.</p>
+          <span class="producto-precio">$110.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="5" data-nombre="Akron Semi 25W50" data-precio="110">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Akron Semi 25W50" data-precio="110">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="aceite semisintetico castrol 5w20 5w30" data-categoria="aceite">
+          <h4>Castrol Semisintético 5W20/5W30</h4>
+          <p class="producto-desc">Tecnología de fluidez avanzada.</p>
+          <span class="producto-precio">$185.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="6" data-nombre="Castrol Semi 5W20/5W30" data-precio="185">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Castrol Semi 5W20/5W30" data-precio="185">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="aceite semisintetico castrol 10w30 10w40 15w40 20w50 25w60" data-categoria="aceite">
+          <h4>Castrol Semisintético Multigrado</h4>
+          <p class="producto-desc">10W30, 10W40, 15W40, 20W50, 25W60.</p>
+          <span class="producto-precio">$175.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="7" data-nombre="Castrol Semi Multigrado" data-precio="175">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Castrol Semi Multigrado" data-precio="175">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="aceite gonher turbo 25w50" data-categoria="aceite">
+          <h4>Gonher Turbo 25W50</h4>
+          <p class="producto-desc">Protección térmica eficiente.</p>
+          <span class="producto-precio">$100.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="8" data-nombre="Gonher Turbo 25W50" data-precio="100">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Gonher Turbo 25W50" data-precio="100">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="aceite gonher select 20w50" data-categoria="aceite">
+          <h4>Gonher Select 20W50</h4>
+          <p class="producto-desc">Lubricación confiable y económica.</p>
+          <span class="producto-precio">$110.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="9" data-nombre="Gonher Select 20W50" data-precio="110">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Gonher Select 20W50" data-precio="110">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="aceite raloy 5w30 10w30 15w40 20w50" data-categoria="aceite">
+          <h4>Raloy Semisintético Multigrado</h4>
+          <p class="producto-desc">5W30, 10W30, 15W40, 20W50.</p>
+          <span class="producto-precio">$130.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="10" data-nombre="Raloy Semi Multigrado" data-precio="130">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Raloy Semi Multigrado" data-precio="130">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="aceite motul 10w30 15w40 20w50" data-categoria="aceite">
+          <h4>Motul 10W30/15W40/20W50</h4>
+          <p class="producto-desc">Rendimiento superior en lubricantes.</p>
+          <span class="producto-precio">$120.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="11" data-nombre="Motul Multigrado" data-precio="120">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Motul Multigrado" data-precio="120">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="aceite petronas 20w50" data-categoria="aceite">
+          <h4>Petronas 20W50</h4>
+          <p class="producto-desc">Protección contra depósitos e impurezas.</p>
+          <span class="producto-precio">$130.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="12" data-nombre="Petronas 20W50" data-precio="130">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Petronas 20W50" data-precio="130">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="aceite kendall 5w30" data-categoria="aceite">
+          <h4>Kendall 5W30</h4>
+          <p class="producto-desc">Excelente protección contra la fricción.</p>
+          <span class="producto-precio">$100.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="13" data-nombre="Kendall 5W30" data-precio="100">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Kendall 5W30" data-precio="100">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="aceite peak 5w30" data-categoria="aceite">
+          <h4>Peak 5W30</h4>
+          <p class="producto-desc">Rendimiento optimizado para motor.</p>
+          <span class="producto-precio">$100.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="14" data-nombre="Peak 5W30" data-precio="100">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Peak 5W30" data-precio="100">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="aceite repsol 5w30 15w40 25w50" data-categoria="aceite">
+          <h4>Repsol 5W30/15W40/25W50</h4>
+          <p class="producto-desc">Tecnología de la más alta calidad.</p>
+          <span class="producto-precio">$120.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="15" data-nombre="Repsol Multigrado" data-precio="120">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Repsol Multigrado" data-precio="120">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="aceite raktor diesel 15w40" data-categoria="aceite">
+          <h4>Raktor Diésel 15W40</h4>
+          <p class="producto-desc">Especializado para servicio diésel.</p>
+          <span class="producto-precio">$120.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="16" data-nombre="Raktor Diésel 15W40" data-precio="120">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Raktor Diésel 15W40" data-precio="120">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="aceite raktor 5w30 10w30 15w40 20w50 25w50" data-categoria="aceite">
+          <h4>Raktor Multigrado</h4>
+          <p class="producto-desc">5W30, 10W30, 15W40, 20W50, 25W50.</p>
+          <span class="producto-precio">$120.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="17" data-nombre="Raktor Multigrado" data-precio="120">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Raktor Multigrado" data-precio="120">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="aceite lth 5w20 5w30 10w30 15w40 20w50" data-categoria="aceite">
+          <h4>LTH Multigrado</h4>
+          <p class="producto-desc">5W20, 5W30, 10W30, 15W40, 20W50.</p>
+          <span class="producto-precio">$100.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="18" data-nombre="LTH Multigrado" data-precio="100">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="LTH Multigrado" data-precio="100">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="aceite de relleno botella gris 20w50" data-categoria="aceite">
+          <h4>Aceite de Relleno Botella Gris 20W50</h4>
+          <p class="producto-desc">Para nivelación rápida de motor.</p>
+          <span class="producto-precio">$70.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="19" data-nombre="Aceite Relleno Gris 20W50" data-precio="70">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Aceite Relleno Gris 20W50" data-precio="70">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="aceite super tech" data-categoria="aceite">
+          <h4>Aceite Super Tech</h4>
+          <p class="producto-desc">Lubricación económica multitrabajo.</p>
+          <span class="producto-precio">$70.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="20" data-nombre="Aceite Super Tech" data-precio="70">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Aceite Super Tech" data-precio="70">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="aceite diator" data-categoria="aceite">
+          <h4>Aceite Diator</h4>
+          <p class="producto-desc">Protección confiable.</p>
+          <span class="producto-precio">$70.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="21" data-nombre="Aceite Diator" data-precio="70">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Aceite Diator" data-precio="70">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="aceite roshfrans botella 5w30 10w30 15w30 20w50 25w50" data-categoria="aceite">
+          <h4>Roshfrans Botella Multigrado</h4>
+          <p class="producto-desc">5W30, 10W30, 15W30, 20W50, 25W50.</p>
+          <span class="producto-precio">$100.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="22" data-nombre="Roshfrans Botella Multigrado" data-precio="100">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Roshfrans Botella Multigrado" data-precio="100">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="aceite reciclado" data-categoria="aceite">
+          <h4>Aceite Reciclado</h4>
+          <p class="producto-desc">Opción económica.</p>
+          <span class="producto-precio">$70.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="23" data-nombre="Aceite Reciclado" data-precio="70">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Aceite Reciclado" data-precio="70">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="aceite raspado" data-categoria="aceite">
+          <h4>Aceite Raspado</h4>
+          <p class="producto-desc">Para uso básico.</p>
+          <span class="producto-precio">$70.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="24" data-nombre="Aceite Raspado" data-precio="70">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Aceite Raspado" data-precio="70">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="aceite de bolsa roshfrans multigrado" data-categoria="aceite">
+          <h4>Aceite de Bolsa Roshfrans Multigrado</h4>
+          <p class="producto-desc">Presentación práctica en bolsa.</p>
+          <span class="producto-precio">$100.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="25" data-nombre="Bolsa Roshfrans Multigrado" data-precio="100">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Bolsa Roshfrans Multigrado" data-precio="100">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="aceite de bolsa bardahl multigrado" data-categoria="aceite">
+          <h4>Aceite de Bolsa Bardahl Multigrado</h4>
+          <p class="producto-desc">Presentación práctica en bolsa.</p>
+          <span class="producto-precio">$100.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="26" data-nombre="Bolsa Bardahl Multigrado" data-precio="100">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Bolsa Bardahl Multigrado" data-precio="100">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="aceite de bolsa motor matic monogrado" data-categoria="aceite">
+          <h4>Aceite de Bolsa Motor Matic Monogrado</h4>
+          <p class="producto-desc">Presentación económica en bolsa.</p>
+          <span class="producto-precio">$70.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="27" data-nombre="Bolsa Motor Matic Monogrado" data-precio="70">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Bolsa Motor Matic Monogrado" data-precio="70">Comprar 💲</button>
+          </div>
+        </div>
+
+        <!-- ACEITES SINTÉTICOS -->
+        <div class="producto-card" data-nombre="aceite sintetico castrol 0w20 5w20 5w30 10w30" data-categoria="aceite">
+          <h4>Castrol Sintético 0W20/5W20/5W30/10W30</h4>
+          <p class="producto-desc">100% Sintético para máxima potencia.</p>
+          <span class="producto-precio">$280.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="28" data-nombre="Castrol Sintético 0W20-10W30" data-precio="280">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Castrol Sintético 0W20-10W30" data-precio="280">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="aceite sintetico roshfrans 5w40" data-categoria="aceite">
+          <h4>Roshfrans Sintético 5W40</h4>
+          <p class="producto-desc">Formulación sintética para alto rendimiento.</p>
+          <span class="producto-precio">$200.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="29" data-nombre="Roshfrans Sintético 5W40" data-precio="200">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Roshfrans Sintético 5W40" data-precio="200">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="aceite sintetico mobil 0w20 5w20 5w30 10w30" data-categoria="aceite">
+          <h4>Mobil Sintético 0W20/5W20/5W30/10W30</h4>
+          <p class="producto-desc">Tecnología sintética de protección continua.</p>
+          <span class="producto-precio">$220.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="30" data-nombre="Mobil Sintético 0W20-10W30" data-precio="220">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Mobil Sintético 0W20-10W30" data-precio="220">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="aceite sintetico akron spitzeen 5w30" data-categoria="aceite">
+          <h4>Akron Spitzeen Sintético 5W30</h4>
+          <p class="producto-desc">Protección sintética de grado superior.</p>
+          <span class="producto-precio">$200.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="31" data-nombre="Akron Spitzeen 5W30" data-precio="200">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Akron Spitzeen 5W30" data-precio="200">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="aceite sintetico ultra clean 0w20" data-categoria="aceite">
+          <h4>Ultra Clean Sintético 0W20</h4>
+          <p class="producto-desc">Máxima limpieza y fluidez.</p>
+          <span class="producto-precio">$220.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="32" data-nombre="Ultra Clean 0W20" data-precio="220">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Ultra Clean 0W20" data-precio="220">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="aceite sintetico lth 5w20 5w40 5w50" data-categoria="aceite">
+          <h4>LTH Sintético 5W20/5W40/5W50</h4>
+          <p class="producto-desc">Sintético multipropósito.</p>
+          <span class="producto-precio">$180.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="33" data-nombre="LTH Sintético Multigrado" data-precio="180">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="LTH Sintético Multigrado" data-precio="180">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="aceite sintetico raktor 5w20 5w30" data-categoria="aceite">
+          <h4>Raktor Sintético 5W20/5W30</h4>
+          <p class="producto-desc">Formulación sintética avanzada.</p>
+          <span class="producto-precio">$200.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="34" data-nombre="Raktor Sintético 5W20/5W30" data-precio="200">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Raktor Sintético 5W20/5W30" data-precio="200">Comprar 💲</button>
+          </div>
+        </div>
+
+        <!-- GARRAFAS DE ACEITE SEMISINTÉTICO -->
+        <div class="producto-card" data-nombre="garrafa akron 5w30 10w30 15w40 20w50" data-categoria="aceite">
+          <h4>Garrafa Akron Semisintético</h4>
+          <p class="producto-desc">5W30, 10W30, 15W40, 20W50.</p>
+          <span class="producto-precio">$490.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="35" data-nombre="Garrafa Akron Semi" data-precio="490">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Garrafa Akron Semi" data-precio="490">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="garrafa mobil 5w30 10w40 10w30" data-categoria="aceite">
+          <h4>Garrafa Mobil Semisintético</h4>
+          <p class="producto-desc">5W30, 10W40, 10W30.</p>
+          <span class="producto-precio">$750.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="36" data-nombre="Garrafa Mobil Semi" data-precio="750">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Garrafa Mobil Semi" data-precio="750">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="garrafa castrol 15w40 20w50" data-categoria="aceite">
+          <h4>Garrafa Castrol 15W40/20W50</h4>
+          <p class="producto-desc">Protección avanzada en garrafa.</p>
+          <span class="producto-precio">$890.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="37" data-nombre="Garrafa Castrol 15W40/20W50" data-precio="890">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Garrafa Castrol 15W40/20W50" data-precio="890">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="garrafa raloy 5w30" data-categoria="aceite">
+          <h4>Garrafa Raloy 5W30</h4>
+          <p class="producto-desc">Excelente rendimiento para tu motor.</p>
+          <span class="producto-precio">$750.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="38" data-nombre="Garrafa Raloy 5W30" data-precio="750">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Garrafa Raloy 5W30" data-precio="750">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="garrafa motul 5l 20w50" data-categoria="aceite">
+          <h4>Garrafa Motul 5L 20W50</h4>
+          <p class="producto-desc">Garrafa de 5 litros para servicio completo.</p>
+          <span class="producto-precio">$750.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="39" data-nombre="Garrafa Motul 5L 20W50" data-precio="750">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Garrafa Motul 5L 20W50" data-precio="750">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="garrafa repsol leader 10w30" data-categoria="aceite">
+          <h4>Garrafa Repsol Leader 10W30</h4>
+          <p class="producto-desc">Calidad comprobada en garrafa.</p>
+          <span class="producto-precio">$750.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="40" data-nombre="Garrafa Repsol Leader 10W30" data-precio="750">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Garrafa Repsol Leader 10W30" data-precio="750">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="garrafa repsol leader 5w30" data-categoria="aceite">
+          <h4>Garrafa Repsol Leader 5W30</h4>
+          <p class="producto-desc">Máxima protección sintética en garrafa.</p>
+          <span class="producto-precio">$950.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="41" data-nombre="Garrafa Repsol Leader 5W30" data-precio="950">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Garrafa Repsol Leader 5W30" data-precio="950">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="garrafa petronas 20w50" data-categoria="aceite">
+          <h4>Garrafa Petronas 20W50</h4>
+          <p class="producto-desc">Lubricación confiable en garrafa.</p>
+          <span class="producto-precio">$680.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="42" data-nombre="Garrafa Petronas 20W50" data-precio="680">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Garrafa Petronas 20W50" data-precio="680">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="garrafa roshfrans 25w50" data-categoria="aceite">
+          <h4>Garrafa Roshfrans 25W50</h4>
+          <p class="producto-desc">Protección para alto kilometraje.</p>
+          <span class="producto-precio">$490.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="43" data-nombre="Garrafa Roshfrans 25W50" data-precio="490">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Garrafa Roshfrans 25W50" data-precio="490">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="garrafa raloy 20w50" data-categoria="aceite">
+          <h4>Garrafa Raloy 20W50</h4>
+          <p class="producto-desc">Garrafa de aceite multigrado.</p>
+          <span class="producto-precio">$450.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="44" data-nombre="Garrafa Raloy 20W50" data-precio="450">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Garrafa Raloy 20W50" data-precio="450">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="garrafa ac delco 15w40" data-categoria="aceite">
+          <h4>Garrafa AC Delco 15W40</h4>
+          <p class="producto-desc">Garantía de rendimiento en garrafa.</p>
+          <span class="producto-precio">$320.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="45" data-nombre="Garrafa AC Delco 15W40" data-precio="320">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Garrafa AC Delco 15W40" data-precio="320">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="garrafa castrol 25w60" data-categoria="aceite">
+          <h4>Garrafa Castrol 25W60</h4>
+          <p class="producto-desc">Especial para motores con alto kilometraje.</p>
+          <span class="producto-precio">$750.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="46" data-nombre="Garrafa Castrol 25W60" data-precio="750">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Garrafa Castrol 25W60" data-precio="750">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="garrafa total 20w50" data-categoria="aceite">
+          <h4>Garrafa Total 20W50</h4>
+          <p class="producto-desc">Protección total para tu motor.</p>
+          <span class="producto-precio">$550.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="47" data-nombre="Garrafa Total 20W50" data-precio="550">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Garrafa Total 20W50" data-precio="550">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="garrafa mexicana de lubricantes sae 50" data-categoria="aceite">
+          <h4>Garrafa Mexicana de Lubricantes SAE 50</h4>
+          <p class="producto-desc">Monogrado para alto esfuerzo.</p>
+          <span class="producto-precio">$420.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="48" data-nombre="Garrafa Mex. Lub SAE 50" data-precio="420">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Garrafa Mex. Lub SAE 50" data-precio="420">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="garrafa total mineral 25w50" data-categoria="aceite">
+          <h4>Garrafa Total Mineral 25W50</h4>
+          <p class="producto-desc">Aceite mineral en garrafa para protección pesada.</p>
+          <span class="producto-precio">$550.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="49" data-nombre="Garrafa Total Mineral 25W50" data-precio="550">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Garrafa Total Mineral 25W50" data-precio="550">Comprar 💲</button>
+          </div>
+        </div>
+
+        <!-- GARRAFAS DE ACEITE SINTÉTICO -->
+        <div class="producto-card" data-nombre="garrafa akron spitzeen sintetico 5w30" data-categoria="aceite">
+          <h4>Garrafa Akron Spitzeen Sintético 5W30</h4>
+          <p class="producto-desc">Máxima tecnología sintética en garrafa.</p>
+          <span class="producto-precio">$1,050.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="50" data-nombre="Garrafa Akron Spitzeen 5W30" data-precio="1050">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Garrafa Akron Spitzeen 5W30" data-precio="1050">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="garrafa roshfrans sintetico 5w30" data-categoria="aceite">
+          <h4>Garrafa Roshfrans Sintético 5W30</h4>
+          <p class="producto-desc">Rendimiento sintético prolongado.</p>
+          <span class="producto-precio">$1,100.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="51" data-nombre="Garrafa Roshfrans Sint. 5W30" data-precio="1100">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Garrafa Roshfrans Sint. 5W30" data-precio="1100">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="garrafa castrol sintetico 5w30" data-categoria="aceite">
+          <h4>Garrafa Castrol Sintético 5W30</h4>
+          <p class="producto-desc">Protección superior sintética.</p>
+          <span class="producto-precio">$1,070.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="52" data-nombre="Garrafa Castrol Sint. 5W30" data-precio="1070">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Garrafa Castrol Sint. 5W30" data-precio="1070">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="garrafa mobil sintetico 5w20 5w30" data-categoria="aceite">
+          <h4>Garrafa Mobil Sintético 5W20/5W30</h4>
+          <p class="producto-desc">Sintético prémium en presentación garrafa.</p>
+          <span class="producto-precio">$1,000.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="53" data-nombre="Garrafa Mobil Sint. 5W20/5W30" data-precio="1000">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Garrafa Mobil Sint. 5W20/5W30" data-precio="1000">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="garrafa repsol gasolina diesel sintetico 5w30" data-categoria="aceite">
+          <h4>Garrafa Repsol Gasolina/Diésel 5W30</h4>
+          <p class="producto-desc">Formulación sintética para todo motor.</p>
+          <span class="producto-precio">$1,200.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="54" data-nombre="Garrafa Repsol Gas/Diesel 5W30" data-precio="1200">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Garrafa Repsol Gas/Diesel 5W30" data-precio="1200">Comprar 💲</button>
+          </div>
+        </div>
+
+        <!-- FILTROS Y DIRECCIÓN HIDRÁULICA -->
+        <div class="producto-card" data-nombre="filtros metalicos de aceite" data-categoria="aceite">
+          <h4>Filtro de Aceite Metálico</h4>
+          <p class="producto-desc">Filtración eficiente de impurezas.</p>
+          <span class="producto-precio">$100.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="55" data-nombre="Filtro Metalico" data-precio="100">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Filtro Metalico" data-precio="100">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="filtros sinteticos de aceite" data-categoria="aceite">
+          <h4>Filtro de Aceite Sintético</h4>
+          <p class="producto-desc">Filtración sintética de alta durabilidad.</p>
+          <span class="producto-precio">$130.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="56" data-nombre="Filtro Sintetico" data-precio="130">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Filtro Sintetico" data-precio="130">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="bardahl 300ml direccion hidraulica" data-categoria="transmision">
+          <h4>Bardahl Dirección Hidráulica 300ml</h4>
+          <p class="producto-desc">Fluido suave para dirección.</p>
+          <span class="producto-precio">$45.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="57" data-nombre="Bardahl Dir. Hid. 300ml" data-precio="45">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Bardahl Dir. Hid. 300ml" data-precio="45">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="roshfrans 350ml direccion hidraulica" data-categoria="transmision">
+          <h4>Roshfrans Dirección Hidráulica 350ml</h4>
+          <p class="producto-desc">Protección y desempeño en dirección.</p>
+          <span class="producto-precio">$50.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="58" data-nombre="Roshfrans Dir. Hid. 350ml" data-precio="50">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Roshfrans Dir. Hid. 350ml" data-precio="50">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="emssol direccion hidraulica" data-categoria="transmision">
+          <h4>Emssol Dirección Hidráulica</h4>
+          <p class="producto-desc">Fluido para sistema hidráulico.</p>
+          <span class="producto-precio">$45.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="59" data-nombre="Emssol Dir. Hid." data-precio="45">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Emssol Dir. Hid." data-precio="45">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="bardahl 1l direccion hidraulica" data-categoria="transmision">
+          <h4>Bardahl Dirección Hidráulica 1L</h4>
+          <p class="producto-desc">Fluido suave para dirección hidráulica y transmisión.</p>
+          <span class="producto-precio">$100.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="60" data-nombre="Bardahl Dir. Hid. 1L" data-precio="100">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Bardahl Dir. Hid. 1L" data-precio="100">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="roshfrans diator 95 direccion hidraulica 1l" data-categoria="transmision">
+          <h4>Roshfrans Hidráulico Diator 95 1L</h4>
+          <p class="producto-desc">Fluido para dirección e hidráulico de alto nivel.</p>
+          <span class="producto-precio">$95.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="61" data-nombre="Roshfrans Diator 95 1L" data-precio="95">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Roshfrans Diator 95 1L" data-precio="95">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="emssol 946 ml direccion hidraulica" data-categoria="transmision">
+          <h4>Emssol Dirección Hidráulica 946ml</h4>
+          <p class="producto-desc">Presentación completa de fluido hidráulico.</p>
+          <span class="producto-precio">$70.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="62" data-nombre="Emssol Dir. Hid. 946ml" data-precio="70">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Emssol Dir. Hid. 946ml" data-precio="70">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="roshfrans fluido hidraulico 1l" data-categoria="transmision">
+          <h4>Roshfrans Fluido Hidráulico 1L</h4>
+          <p class="producto-desc">Protección contra el desgaste en sistemas hidráulicos.</p>
+          <span class="producto-precio">$115.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="63" data-nombre="Roshfrans Hidraulico 1L" data-precio="115">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Roshfrans Hidraulico 1L" data-precio="115">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="roshfrans 80w90 multigrado gl 5" data-categoria="transmision">
+          <h4>Roshfrans 80W90 Multigrado GL-5 1L</h4>
+          <p class="producto-desc">Aceite para transmisión e hidráulico pesado.</p>
+          <span class="producto-precio">$120.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="64" data-nombre="Roshfrans 80W90 GL-5 1L" data-precio="120">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Roshfrans 80W90 GL-5 1L" data-precio="120">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="roshfrans sae 250" data-categoria="transmision">
+          <h4>Roshfrans SAE 250 1L</h4>
+          <p class="producto-desc">Viscosidad pesada para engranes.</p>
+          <span class="producto-precio">$120.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="65" data-nombre="Roshfrans SAE 250 1L" data-precio="120">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Roshfrans SAE 250 1L" data-precio="120">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="roshfrans all power" data-categoria="transmision">
+          <h4>Roshfrans All Power 1L</h4>
+          <p class="producto-desc">Fluido hidráulico de máxima fuerza.</p>
+          <span class="producto-precio">$160.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="66" data-nombre="Roshfrans All Power 1L" data-precio="160">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Roshfrans All Power 1L" data-precio="160">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="roshfrans cyt" data-categoria="transmision">
+          <h4>Roshfrans CYT 1L</h4>
+          <p class="producto-desc">Fluido de alta tecnología para transmisiones.</p>
+          <span class="producto-precio">$195.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="67" data-nombre="Roshfrans CYT 1L" data-precio="195">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Roshfrans CYT 1L" data-precio="195">Comprar 💲</button>
+          </div>
+        </div>
+
+        <!-- ANTICONGELANTES -->
+        <div class="producto-card" data-nombre="anticongelante roshfrans climatizado verde bolsa chica" data-categoria="anticongelante">
+          <h4>Roshfrans Climatizado Verde (Bolsa Chica)</h4>
+          <p class="producto-desc">Protección para el sistema de enfriamiento en bolsa chica.</p>
+          <span class="producto-precio">$60.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="68" data-nombre="Roshfrans Verde Bolsa Chica" data-precio="60">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Roshfrans Verde Bolsa Chica" data-precio="60">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="anticongelante roshfrans listo para usarse rosa bolsa chica" data-categoria="anticongelante">
+          <h4>Roshfrans Listo para Usarse Rosa (Bolsa Chica)</h4>
+          <p class="producto-desc">Anticongelante listo para aplicar en presentación pequeña.</p>
+          <span class="producto-precio">$70.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="69" data-nombre="Roshfrans Rosa Bolsa Chica" data-precio="70">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Roshfrans Rosa Bolsa Chica" data-precio="70">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="anticongelante roshfrans concentrado azul bolsa chica" data-categoria="anticongelante">
+          <h4>Roshfrans Concentrado Azul (Bolsa Chica)</h4>
+          <p class="producto-desc">Fórmula azul concentrada para máxima protección.</p>
+          <span class="producto-precio">$65.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="70" data-nombre="Roshfrans Azul Bolsa Chica" data-precio="65">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Roshfrans Azul Bolsa Chica" data-precio="65">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="anticongelante bardahl concentrado verde garrafa chica 1l" data-categoria="anticongelante">
+          <h4>Bardahl Concentrado Verde (1L)</h4>
+          <p class="producto-desc">Anticongelante verde concentrado en botella de 1 litro.</p>
+          <span class="producto-precio">$50.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="71" data-nombre="Bardahl Conc. Verde 1L" data-precio="50">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Bardahl Conc. Verde 1L" data-precio="50">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="anticongelante peak climatizado verde garrafa chica 1l" data-categoria="anticongelante">
+          <h4>Peak Climatizado Verde (1L)</h4>
+          <p class="producto-desc">Protección confiable contra temperaturas extremas.</p>
+          <span class="producto-precio">$45.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="72" data-nombre="Peak Climatizado Verde 1L" data-precio="45">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Peak Climatizado Verde 1L" data-precio="45">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="anticongelante bardahl listo para usar garrafa chica 1l" data-categoria="anticongelante">
+          <h4>Bardahl Listo para Usar (1L)</h4>
+          <p class="producto-desc">Fórmula prediluida lista para verter en el radiador.</p>
+          <span class="producto-precio">$50.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="73" data-nombre="Bardahl Listo para Usar 1L" data-precio="50">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Bardahl Listo para Usar 1L" data-precio="50">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="anticongelante gonher garrafa chica 1l" data-categoria="anticongelante">
+          <h4>Gonher Anticongelante (1L)</h4>
+          <p class="producto-desc">Refrigerante y anticongelante de alta durabilidad.</p>
+          <span class="producto-precio">$65.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="74" data-nombre="Gonher Anticongelante 1L" data-precio="65">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Gonher Anticongelante 1L" data-precio="65">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="anticongelante akron garrafa chica 1l" data-categoria="anticongelante">
+          <h4>Akron Anticongelante (1L)</h4>
+          <p class="producto-desc">Protección completa para el sistema de enfriamiento.</p>
+          <span class="producto-precio">$50.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="75" data-nombre="Akron Anticongelante 1L" data-precio="50">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Akron Anticongelante 1L" data-precio="50">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="anticongelante roshfrans climatizado verde garrafa grande" data-categoria="anticongelante">
+          <h4>Roshfrans Climatizado Verde (Garrafa Grande)</h4>
+          <p class="producto-desc">Presentación grande de refrigerante verde para servicio completo.</p>
+          <span class="producto-precio">$200.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="76" data-nombre="Roshfrans Verde Garrafa Grande" data-precio="200">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Roshfrans Verde Garrafa Grande" data-precio="200">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="anticongelante bardahl concentrado negro garrafa grande" data-categoria="anticongelante">
+          <h4>Bardahl Concentrado Negro (Garrafa Grande)</h4>
+          <p class="producto-desc">Máxima concentración y protección contra la corrosión.</p>
+          <span class="producto-precio">$280.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="77" data-nombre="Bardahl Conc. Negro Garrafa" data-precio="280">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Bardahl Conc. Negro Garrafa" data-precio="280">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="anticongelante bardahl 50 50 garrafa grande" data-categoria="anticongelante">
+          <h4>Bardahl 50/50 (Garrafa Grande)</h4>
+          <p class="producto-desc">Mezcla prediluida 50/50 lista para usarse.</p>
+          <span class="producto-precio">$250.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="78" data-nombre="Bardahl 50/50 Garrafa" data-precio="250">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Bardahl 50/50 Garrafa" data-precio="250">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="anticongelante bardahl concentrado amarillo garrafa grande" data-categoria="anticongelante">
+          <h4>Bardahl Concentrado Amarillo (Garrafa Grande)</h4>
+          <p class="producto-desc">Protección avanzada para motores de última generación.</p>
+          <span class="producto-precio">$230.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="79" data-nombre="Bardahl Conc. Amarillo Garrafa" data-precio="230">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Bardahl Conc. Amarillo Garrafa" data-precio="230">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="anticongelante peak climatizado garrafa grande" data-categoria="anticongelante">
+          <h4>Peak Climatizado (Garrafa Grande)</h4>
+          <p class="producto-desc">Mantén la temperatura óptima en tu motor con Peak.</p>
+          <span class="producto-precio">$140.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="80" data-nombre="Peak Climatizado Garrafa" data-precio="140">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Peak Climatizado Garrafa" data-precio="140">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="anticongelante peak hidratado 50 50 garrafa grande" data-categoria="anticongelante">
+          <h4>Peak Hidratado 50/50 (Garrafa Grande)</h4>
+          <p class="producto-desc">Fórmula equilibrada para el cuidado diario del radiador.</p>
+          <span class="producto-precio">$195.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="81" data-nombre="Peak Hidratado 50/50 Garrafa" data-precio="195">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Peak Hidratado 50/50 Garrafa" data-precio="195">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="anticongelante prestone concentrado garrafa grande" data-categoria="anticongelante">
+          <h4>Prestone Concentrado (Garrafa Grande)</h4>
+          <p class="producto-desc">Fórmula prémium para la máxima vida útil del motor.</p>
+          <span class="producto-precio">$420.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="82" data-nombre="Prestone Concentrado Garrafa" data-precio="420">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Prestone Concentrado Garrafa" data-precio="420">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="anticongelante prestone listo para usar garrafa grande" data-categoria="anticongelante">
+          <h4>Prestone Listo para Usar (Garrafa Grande)</h4>
+          <p class="producto-desc">Protección garantizada sin necesidad de mezclar agua.</p>
+          <span class="producto-precio">$195.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="83" data-nombre="Prestone Listo p/Usar Garrafa" data-precio="195">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Prestone Listo p/Usar Garrafa" data-precio="195">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="anticongelante bardahl listo para usarse garrafa grande" data-categoria="anticongelante">
+          <h4>Bardahl Listo para Usarse (Garrafa Grande)</h4>
+          <p class="producto-desc">Garrafa de refrigerante listo para vertido directo.</p>
+          <span class="producto-precio">$170.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="84" data-nombre="Bardahl Listo p/Usar Garrafa" data-precio="170">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Bardahl Listo p/Usar Garrafa" data-precio="170">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="anticongelante raktor deshidratado garrafa grande" data-categoria="anticongelante">
+          <h4>Raktor Deshidratado (Garrafa Grande)</h4>
+          <p class="producto-desc">Anticongelante concentrado deshidratado de alta eficiencia.</p>
+          <span class="producto-precio">$195.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="85" data-nombre="Raktor Deshidratado Garrafa" data-precio="195">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Raktor Deshidratado Garrafa" data-precio="195">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="anticongelante raktor listo para usarse garrafa grande" data-categoria="anticongelante">
+          <h4>Raktor Listo para Usarse (Garrafa Grande)</h4>
+          <p class="producto-desc">Solución refrigerante práctica y de rápida aplicación.</p>
+          <span class="producto-precio">$175.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="86" data-nombre="Raktor Listo p/Usar Garrafa" data-precio="175">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Raktor Listo p/Usar Garrafa" data-precio="175">Comprar 💲</button>
+          </div>
+        </div>
+
+        <!-- TRANSMISIÓN AUTOMÁTICA Y MANUAL -->
+        <div class="producto-card" data-nombre="transmision automatica pro one ii" data-categoria="transmision">
+          <h4>Pro One II Transmisión Automática</h4>
+          <p class="producto-desc">Fluido de transmisión confiable.</p>
+          <span class="producto-precio">$95.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="87" data-nombre="Pro One II ATF" data-precio="95">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Pro One II ATF" data-precio="95">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="transmision automatica atf iii raktor" data-categoria="transmision">
+          <h4>ATF III Raktor Transmisión Automática</h4>
+          <p class="producto-desc">Cambios suaves y mayor protección.</p>
+          <span class="producto-precio">$120.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="88" data-nombre="ATF III Raktor" data-precio="120">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="ATF III Raktor" data-precio="120">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="transmision automatica raloy iii" data-categoria="transmision">
+          <h4>Raloy III Transmisión Automática</h4>
+          <p class="producto-desc">Protección contra fricción.</p>
+          <span class="producto-precio">$110.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="89" data-nombre="Raloy III ATF" data-precio="110">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Raloy III ATF" data-precio="110">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="transmision automatica fram iii" data-categoria="transmision">
+          <h4>FRAM III Transmisión Automática</h4>
+          <p class="producto-desc">Fluido para transmisión de excelente fluidez.</p>
+          <span class="producto-precio">$110.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="90" data-nombre="FRAM III ATF" data-precio="110">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="FRAM III ATF" data-precio="110">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="transmision automatica pro racing" data-categoria="transmision">
+          <h4>Pro Racing Transmisión Automática</h4>
+          <p class="producto-desc">Opción económica para cajas automáticas.</p>
+          <span class="producto-precio">$35.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="91" data-nombre="Pro Racing ATF" data-precio="35">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Pro Racing ATF" data-precio="35">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="transmision automatica gonher iii" data-categoria="transmision">
+          <h4>Gonher III Transmisión Automática</h4>
+          <p class="producto-desc">Fluido para cambios suaves y continuos.</p>
+          <span class="producto-precio">$100.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="92" data-nombre="Gonher III ATF" data-precio="100">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Gonher III ATF" data-precio="100">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="transmision automatica diator iii" data-categoria="transmision">
+          <h4>Diator III Transmisión Automática</h4>
+          <p class="producto-desc">Protección térmica en transmisión.</p>
+          <span class="producto-precio">$100.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="93" data-nombre="Diator III ATF" data-precio="100">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Diator III ATF" data-precio="100">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="transmision automatica akron iv" data-categoria="transmision">
+          <h4>Akron IV Transmisión Automática</h4>
+          <p class="producto-desc">Fluido para cajas automáticas modernas.</p>
+          <span class="producto-precio">$220.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="94" data-nombre="Akron IV ATF" data-precio="220">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Akron IV ATF" data-precio="220">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="atf roshfrans bolsa transmision automatica" data-categoria="transmision">
+          <h4>ATF Roshfrans Bolsa</h4>
+          <p class="producto-desc">Fluido de transmisión en bolsa práctica.</p>
+          <span class="producto-precio">$90.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="95" data-nombre="ATF Roshfrans Bolsa" data-precio="90">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="ATF Roshfrans Bolsa" data-precio="90">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="transmision manual bardahl 1l" data-categoria="transmision">
+          <h4>Bardahl Transmisión Manual 1L</h4>
+          <p class="producto-desc">Fluido para caja estándar.</p>
+          <span class="producto-precio">$100.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="96" data-nombre="Bardahl Transmisión Manual 1L" data-precio="100">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Bardahl Transmisión Manual 1L" data-precio="100">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="roshfrans bolsa estandar y diferencial transmision manual" data-categoria="transmision">
+          <h4>Roshfrans Bolsa (Estándar y Diferencial)</h4>
+          <p class="producto-desc">Lubricante para caja manual y diferencial.</p>
+          <span class="producto-precio">$95.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="97" data-nombre="Roshfrans Estandar Bolsa" data-precio="95">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Roshfrans Estandar Bolsa" data-precio="95">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="transmision manual raktor gear 85w140" data-categoria="transmision">
+          <h4>Raktor Gear 85W140</h4>
+          <p class="producto-desc">Aceite para engranes y diferencial.</p>
+          <span class="producto-precio">$120.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="98" data-nombre="Raktor Gear 85W140" data-precio="120">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Raktor Gear 85W140" data-precio="120">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="garrafa super atf dex iii transmision automatica" data-categoria="transmision">
+          <h4>Garrafa Super ATF DEX III</h4>
+          <p class="producto-desc">Presentación en garrafa para servicio completo.</p>
+          <span class="producto-precio">$450.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="99" data-nombre="Garrafa Super ATF DEX III" data-precio="450">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Garrafa Super ATF DEX III" data-precio="450">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="garrafa mexicana de lubricantes hidraulico" data-categoria="transmision">
+          <h4>Garrafa Mex. Lub. Hidráulico</h4>
+          <p class="producto-desc">Aceite hidráulico industrial y automotriz en garrafa.</p>
+          <span class="producto-precio">$400.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="100" data-nombre="Garrafa Mex. Lub. Hidraulico" data-precio="400">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Garrafa Mex. Lub. Hidraulico" data-precio="400">Comprar 💲</button>
+          </div>
+        </div>
+
+        <!-- ABRAZADERAS -->
+        <div class="producto-card" data-nombre="abrazadera 78 100mm 31 18 4 pulgadas" data-categoria="abrazadera">
+          <h4>Abrazadera 78-100mm (4")</h4>
+          <p class="producto-desc">Abrazadera reforzada de acero 78-100mm.</p>
+          <span class="producto-precio">$20.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="101" data-nombre="Abrazadera 78-100mm" data-precio="20">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Abrazadera 78-100mm" data-precio="20">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="abrazadera 46 70 mm" data-categoria="abrazadera">
+          <h4>Abrazadera 46-70mm</h4>
+          <p class="producto-desc">Abrazadera metálica ajustable 46-70mm.</p>
+          <span class="producto-precio">$25.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="102" data-nombre="Abrazadera 46-70mm" data-precio="25">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Abrazadera 46-70mm" data-precio="25">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="abrazadera 34 58 mm" data-categoria="abrazadera">
+          <h4>Abrazadera 34-58mm</h4>
+          <p class="producto-desc">Abrazadera para manguera 34-58mm.</p>
+          <span class="producto-precio">$20.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="103" data-nombre="Abrazadera 34-58mm" data-precio="20">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Abrazadera 34-58mm" data-precio="20">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="abrazadera 40 64 mm" data-categoria="abrazadera">
+          <h4>Abrazadera 40-64mm</h4>
+          <p class="producto-desc">Abrazadera metálica 40-64mm.</p>
+          <span class="producto-precio">$25.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="104" data-nombre="Abrazadera 40-64mm" data-precio="25">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Abrazadera 40-64mm" data-precio="25">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="abrazadera 10 23 mm" data-categoria="abrazadera">
+          <h4>Abrazadera 10-23mm</h4>
+          <p class="producto-desc">Abrazadera chica de ajuste fino 10-23mm.</p>
+          <span class="producto-precio">$17.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="105" data-nombre="Abrazadera 10-23mm" data-precio="17">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Abrazadera 10-23mm" data-precio="17">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="abrazadera 6 pulgadas" data-categoria="abrazadera">
+          <h4>Abrazadera 6"</h4>
+          <p class="producto-desc">Abrazadera de 6 pulgadas.</p>
+          <span class="producto-precio">$15.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="106" data-nombre="Abrazadera 6 pulgadas" data-precio="15">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Abrazadera 6 pulgadas" data-precio="15">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="abrazadera 4 pulgadas" data-categoria="abrazadera">
+          <h4>Abrazadera 4"</h4>
+          <p class="producto-desc">Abrazadera estándar de 4 pulgadas.</p>
+          <span class="producto-precio">$10.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="107" data-nombre="Abrazadera 4 pulgadas" data-precio="10">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Abrazadera 4 pulgadas" data-precio="10">Comprar 💲</button>
+          </div>
+        </div>
+
+        <!-- LÍQUIDO PARA FRENOS -->
+        <div class="producto-card" data-nombre="liquido para frenos gonher 250ml dot 3" data-categoria="frenos">
+          <h4>Gonher 250ml DOT 3</h4>
+          <p class="producto-desc">Para uso diario en sistema de frenos.</p>
+          <span class="producto-precio">$50.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="108" data-nombre="Gonher 250ml DOT 3" data-precio="50">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Gonher 250ml DOT 3" data-precio="50">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="liquido para frenos akron 250ml dot 3" data-categoria="frenos">
+          <h4>Akron 250ml DOT 3</h4>
+          <p class="producto-desc">Seguridad de frenado estándar.</p>
+          <span class="producto-precio">$50.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="109" data-nombre="Akron 250ml DOT 3" data-precio="50">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Akron 250ml DOT 3" data-precio="50">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="liquido para frenos ecom 280ml dot 4" data-categoria="frenos">
+          <h4>ECOM 280ml DOT 4</h4>
+          <p class="producto-desc">Mayor punto de ebullición para frenado exigente.</p>
+          <span class="producto-precio">$75.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="110" data-nombre="ECOM 280ml DOT 4" data-precio="75">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="ECOM 280ml DOT 4" data-precio="75">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="liquido para frenos wagner 350ml dot 3" data-categoria="frenos">
+          <h4>Wagner 350ml DOT 3</h4>
+          <p class="producto-desc">Alto desempeño para el pedal de freno.</p>
+          <span class="producto-precio">$50.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="111" data-nombre="Wagner 350ml DOT 3" data-precio="50">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Wagner 350ml DOT 3" data-precio="50">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="liquido para frenos raloy 250ml dot 3" data-categoria="frenos">
+          <h4>Raloy 250ml DOT 3</h4>
+          <p class="producto-desc">Protección contra humedad en líneas de freno.</p>
+          <span class="producto-precio">$45.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="112" data-nombre="Raloy 250ml DOT 3" data-precio="45">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Raloy 250ml DOT 3" data-precio="45">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="liquido para frenos roshfrans 350ml dot 4" data-categoria="frenos">
+          <h4>Roshfrans 350ml DOT 4</h4>
+          <p class="producto-desc">Protección contra vapor lock.</p>
+          <span class="producto-precio">$75.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="113" data-nombre="Roshfrans 350ml DOT 4" data-precio="75">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Roshfrans 350ml DOT 4" data-precio="75">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="liquido para frenos total 325ml dot 3" data-categoria="frenos">
+          <h4>Total 325ml DOT 3</h4>
+          <p class="producto-desc">Presión constante de frenado.</p>
+          <span class="producto-precio">$45.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="114" data-nombre="Total 325ml DOT 3" data-precio="45">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Total 325ml DOT 3" data-precio="45">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="liquido para frenos bardahl 350ml dot 3" data-categoria="frenos">
+          <h4>Bardahl 350ml DOT 3</h4>
+          <p class="producto-desc">Seguridad garantizada para el sistema hidráulico.</p>
+          <span class="producto-precio">$50.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="115" data-nombre="Bardahl 350ml DOT 3" data-precio="50">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Bardahl 350ml DOT 3" data-precio="50">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="liquido para frenos roshfrans 950ml dot 3 litro" data-categoria="frenos">
+          <h4>Roshfrans 950ml DOT 3 (Litro)</h4>
+          <p class="producto-desc">Presentación de 1 litro para mantenimiento.</p>
+          <span class="producto-precio">$100.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="116" data-nombre="Roshfrans Litro DOT 3" data-precio="100">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Roshfrans Litro DOT 3" data-precio="100">Comprar 💲</button>
+          </div>
+        </div>
+
+        <!-- DESENGRASANTES Y GRASAS -->
+        <div class="producto-card" data-nombre="desengrasante crc" data-categoria="grasa">
+          <h4>Desengrasante CRC</h4>
+          <p class="producto-desc">Limpiador para partes metálicas.</p>
+          <span class="producto-precio">$95.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="117" data-nombre="Desengrasante CRC" data-precio="95">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Desengrasante CRC" data-precio="95">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="desengrasante ats" data-categoria="grasa">
+          <h4>Desengrasante ATS</h4>
+          <p class="producto-desc">Desengrasante industrial de alta potencia.</p>
+          <span class="producto-precio">$60.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="118" data-nombre="Desengrasante ATS" data-precio="60">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Desengrasante ATS" data-precio="60">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="desengrasante para manos" data-categoria="grasa">
+          <h4>Desengrasante para Manos</h4>
+          <p class="producto-desc">Limpieza profunda de la piel sin irritar.</p>
+          <span class="producto-precio">$139.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="119" data-nombre="Desengrasante para Manos" data-precio="139">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Desengrasante para Manos" data-precio="139">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="desengrasante para manos ats 300ml" data-categoria="grasa">
+          <h4>Desengrasante para Manos ATS 300ml</h4>
+          <p class="producto-desc">Limpia grasa de la piel rápidamente.</p>
+          <span class="producto-precio">$60.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="120" data-nombre="Desengrasante Manos ATS 300ml" data-precio="60">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Desengrasante Manos ATS 300ml" data-precio="60">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="grasa roshfrans chasis 250g" data-categoria="grasa">
+          <h4>Grasa Roshfrans Chasis 250g</h4>
+          <p class="producto-desc">Grasa para chasis y suspensión.</p>
+          <span class="producto-precio">$30.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="121" data-nombre="Grasa Chasis Roshfrans 250g" data-precio="30">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Grasa Chasis Roshfrans 250g" data-precio="30">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="grasa roshfrans juntas 250g" data-categoria="grasa">
+          <h4>Grasa Roshfrans Juntas 250g</h4>
+          <p class="producto-desc">Especial para homocinéticas y juntas.</p>
+          <span class="producto-precio">$50.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="122" data-nombre="Grasa Juntas Roshfrans 250g" data-precio="50">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Grasa Juntas Roshfrans 250g" data-precio="50">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="grasa roshfrans altas temperaturas 400g" data-categoria="grasa">
+          <h4>Grasa Roshfrans Altas Temps. 400g</h4>
+          <p class="producto-desc">Especial para baleros y trabajo pesado.</p>
+          <span class="producto-precio">$75.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="123" data-nombre="Grasa Alta Temp Roshfrans 400g" data-precio="75">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Grasa Alta Temp Roshfrans 400g" data-precio="75">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="grasa bardahl alta temperatura 250g" data-categoria="grasa">
+          <h4>Grasa Bardahl Alta Temp. 250g</h4>
+          <p class="producto-desc">Soporta alta fricción y temperatura.</p>
+          <span class="producto-precio">$48.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="124" data-nombre="Grasa Bardahl Alta Temp 250g" data-precio="48">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Grasa Bardahl Alta Temp 250g" data-precio="48">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="grasa bardahl alta temperatura 450g" data-categoria="grasa">
+          <h4>Grasa Bardahl Alta Temp. 450g</h4>
+          <p class="producto-desc">Protección contra calor extremo.</p>
+          <span class="producto-precio">$80.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="125" data-nombre="Grasa Bardahl Alta Temp 450g" data-precio="80">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Grasa Bardahl Alta Temp 450g" data-precio="80">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="cinta teflon" data-categoria="abrazadera">
+          <h4>Cinta Teflón</h4>
+          <p class="producto-desc">Sella roscas y evita fugas de fluidos.</p>
+          <span class="producto-precio">$15.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="126" data-nombre="Cinta Teflon" data-precio="15">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Cinta Teflon" data-precio="15">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="crc grasa dielectrica" data-categoria="grasa">
+          <h4>CRC Grasa Dieléctrica</h4>
+          <p class="producto-desc">Protege conexiones eléctricas del agua y corrosión.</p>
+          <span class="producto-precio">$390.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="127" data-nombre="CRC Grasa Dielectrica" data-precio="390">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="CRC Grasa Dielectrica" data-precio="390">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="antisulfatante para terminales de bateria" data-categoria="abrazadera">
+          <h4>Antisulfatante</h4>
+          <p class="producto-desc">Evita la formación de sulfato en postes de batería.</p>
+          <span class="producto-precio">$5.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="128" data-nombre="Antisulfatante" data-precio="5">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Antisulfatante" data-precio="5">Comprar 💲</button>
+          </div>
+        </div>
+
+        <!-- QUÍMICOS / CARBOCLEAN / ACCESORIOS Y OTROS -->
+        <div class="producto-card" data-nombre="carboclean ax pro" data-categoria="carboclean">
+          <h4>Limpiador de Carburador AX Pro</h4>
+          <p class="producto-desc">Limpieza efectiva de cuerpo de aceleración.</p>
+          <span class="producto-precio">$75.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="129" data-nombre="Carboclean AX Pro" data-precio="75">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Carboclean AX Pro" data-precio="75">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="carboclean raktor" data-categoria="carboclean">
+          <h4>Limpiador de Carburador Raktor</h4>
+          <p class="producto-desc">Desprende el carbón pegado al instante.</p>
+          <span class="producto-precio">$75.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="130" data-nombre="Carboclean Raktor" data-precio="75">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Carboclean Raktor" data-precio="75">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="carboclean zoms" data-categoria="carboclean">
+          <h4>Limpiador de Carburador ZOMS</h4>
+          <p class="producto-desc">Fórmula de disparo rápido desengrasante.</p>
+          <span class="producto-precio">$85.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="131" data-nombre="Carboclean ZOMS" data-precio="85">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Carboclean ZOMS" data-precio="85">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="carboclean akron" data-categoria="carboclean">
+          <h4>Limpiador de Carburador Akron</h4>
+          <p class="producto-desc">Limpieza rápida de inyectores y válvulas.</p>
+          <span class="producto-precio">$65.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="132" data-nombre="Carboclean Akron" data-precio="65">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Carboclean Akron" data-precio="65">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="carboclean bardahl i" data-categoria="carboclean">
+          <h4>Limpiador de Carburador Bardahl I</h4>
+          <p class="producto-desc">Remueve gomas y barnices en minutos.</p>
+          <span class="producto-precio">$65.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="133" data-nombre="Carboclean Bardahl I" data-precio="65">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Carboclean Bardahl I" data-precio="65">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="carboclean bardahl ii" data-categoria="carboclean">
+          <h4>Limpiador de Carburador Bardahl II</h4>
+          <p class="producto-desc">Fórmula concentrada de mayor presión.</p>
+          <span class="producto-precio">$92.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="134" data-nombre="Carboclean Bardahl II" data-precio="92">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Carboclean Bardahl II" data-precio="92">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="ecom lavador interno motor flush" data-categoria="aditivo">
+          <h4>ECOM Lavador Interno (Motor Flush)</h4>
+          <p class="producto-desc">Limpia el lodo acumulado dentro del motor.</p>
+          <span class="producto-precio">$115.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="135" data-nombre="ECOM Motor Flush" data-precio="115">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="ECOM Motor Flush" data-precio="115">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="ecom para inyectores negro" data-categoria="aditivo">
+          <h4>ECOM Limpiador de Inyectores (Negro)</h4>
+          <p class="producto-desc">Fórmula concentrada para tanque de gasolina.</p>
+          <span class="producto-precio">$120.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="136" data-nombre="ECOM Inyectores Negro" data-precio="120">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="ECOM Inyectores Negro" data-precio="120">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="bardahl evita el humo" data-categoria="aditivo">
+          <h4>Bardahl Evita el Humo</h4>
+          <p class="producto-desc">Reduce la quema de aceite y humo azul.</p>
+          <span class="producto-precio">$75.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="137" data-nombre="Bardahl Evita Humo" data-precio="75">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Bardahl Evita Humo" data-precio="75">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="bardahl aditivo para transmision automatica" data-categoria="aditivo">
+          <h4>Bardahl Aditivo Transmisión Automática</h4>
+          <p class="producto-desc">Suaviza el cambio de marchas y frena fugas.</p>
+          <span class="producto-precio">$75.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="138" data-nombre="Bardahl Aditivo Transmision" data-precio="75">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Bardahl Aditivo Transmision" data-precio="75">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="restore restaurador de motores y lubricante" data-categoria="aditivo">
+          <h4>Restore Restaurador de Motores</h4>
+          <p class="producto-desc">Restaura la compresión y potencia del motor.</p>
+          <span class="producto-precio">$150.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="139" data-nombre="Restore Restaurador de Motores" data-precio="150">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Restore Restaurador de Motores" data-precio="150">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="bardahl aflojatodo wb 50" data-categoria="carboclean">
+          <h4>Bardahl Aflojatodo WB-50</h4>
+          <p class="producto-desc">Lubrica y desoxida piezas trabadas.</p>
+          <span class="producto-precio">$75.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="140" data-nombre="Bardahl WB-50" data-precio="75">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Bardahl WB-50" data-precio="75">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="zoms aflojatodo 400ml" data-categoria="carboclean">
+          <h4>ZOMS Aflojatodo 400ml</h4>
+          <p class="producto-desc">Penetrante y liberador de óxido.</p>
+          <span class="producto-precio">$100.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="141" data-nombre="ZOMS Aflojatodo 400ml" data-precio="100">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="ZOMS Aflojatodo 400ml" data-precio="100">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="aflojatodo general" data-categoria="carboclean">
+          <h4>Aflojatodo Multiusos</h4>
+          <p class="producto-desc">Penetrante anticorrosivo para piezas mecánicas.</p>
+          <span class="producto-precio">$175.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="142" data-nombre="Aflojatodo Multiusos" data-precio="175">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Aflojatodo Multiusos" data-precio="175">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="limpiador de inyectores presurizado" data-categoria="carboclean">
+          <h4>Limpiador de Inyectores Presurizado</h4>
+          <p class="producto-desc">Aplicación directa con presión.</p>
+          <span class="producto-precio">$85.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="143" data-nombre="Limpiador Inyectores Presurizado" data-precio="85">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Limpiador Inyectores Presurizado" data-precio="85">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="rislone reparador de transmision automatica 500ml" data-categoria="aditivo">
+          <h4>Rislone Reparador de Transmisión 500ml</h4>
+          <p class="producto-desc">Detiene fugas y mejora los cambios.</p>
+          <span class="producto-precio">$280.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="144" data-nombre="Rislone Rep. Transmisión 500ml" data-precio="280">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Rislone Rep. Transmisión 500ml" data-precio="280">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="rislone reparador para el reten del ciguenal 500ml" data-categoria="aditivo">
+          <h4>Rislone Reparador Retén Cigüeñal 500ml</h4>
+          <p class="producto-desc">Sella las fugas de aceite en el retén principal.</p>
+          <span class="producto-precio">$220.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="145" data-nombre="Rislone Rep. Reten Cigueñal" data-precio="220">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Rislone Rep. Reten Cigueñal" data-precio="220">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="rislone sellador del bloque cobre liquido 383g" data-categoria="aditivo">
+          <h4>Rislone Sellador del Bloque Cobre Líquido</h4>
+          <p class="producto-desc">Sella grietas en bloque y empaques.</p>
+          <span class="producto-precio">$170.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="146" data-nombre="Rislone Sellador Cobre Líquido" data-precio="170">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Rislone Sellador Cobre Líquido" data-precio="170">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="rislone sellador de fugas del radiador aluminio" data-categoria="aditivo">
+          <h4>Rislone Sellador Fugas Radiador Aluminio</h4>
+          <p class="producto-desc">Detiene fisuras en radiadores de aluminio.</p>
+          <span class="producto-precio">$170.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="147" data-nombre="Rislone Sellador Radiador Aluminio" data-precio="170">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Rislone Sellador Radiador Aluminio" data-precio="170">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="blaster pb 50 lubricante multiusos" data-categoria="carboclean">
+          <h4>Blaster PB-50 Lubricante Multiusos</h4>
+          <p class="producto-desc">Afloja y lubrica mecanismos trabados.</p>
+          <span class="producto-precio">$135.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="148" data-nombre="Blaster PB-50 Multiusos" data-precio="135">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Blaster PB-50 Multiusos" data-precio="135">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="ampolleta de lucas" data-categoria="aditivo">
+          <h4>Ampolleta Lucas</h4>
+          <p class="producto-desc">Tratamiento concentrado para alto rendimiento.</p>
+          <span class="producto-precio">$95.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="149" data-nombre="Ampolleta Lucas" data-precio="95">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Ampolleta Lucas" data-precio="95">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="lucas aditivo 700 ml" data-categoria="aditivo">
+          <h4>Aditivo Lucas 700ml</h4>
+          <p class="producto-desc">Estabilizador de aceite para reducir la fricción.</p>
+          <span class="producto-precio">$390.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="150" data-nombre="Lucas Aditivo 700ml" data-precio="390">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Lucas Aditivo 700ml" data-precio="390">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="blaster penetrante" data-categoria="carboclean">
+          <h4>Blaster Penetrante Especial</h4>
+          <p class="producto-desc">Rompe el óxido pegado en segundos.</p>
+          <span class="producto-precio">$186.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="151" data-nombre="Blaster Penetrante" data-precio="186">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Blaster Penetrante" data-precio="186">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="agua para bateria akron 460 ml" data-categoria="abrazadera">
+          <h4>Agua para Batería Akron 460ml</h4>
+          <p class="producto-desc">Agua desmineralizada para extender la vida de la batería.</p>
+          <span class="producto-precio">$40.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="152" data-nombre="Agua Bateria Akron 460ml" data-precio="40">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Agua Bateria Akron 460ml" data-precio="40">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="agua para bateria ax pro 460ml" data-categoria="abrazadera">
+          <h4>Agua para Batería AX Pro 460ml</h4>
+          <p class="producto-desc">Agua destilada para celdas de batería.</p>
+          <span class="producto-precio">$30.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="153" data-nombre="Agua Bateria AX Pro 460ml" data-precio="30">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Agua Bateria AX Pro 460ml" data-precio="30">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="cinta de aislar verze" data-categoria="abrazadera">
+          <h4>Cinta de Aislar Verze</h4>
+          <p class="producto-desc">Aislamiento eléctrico de excelente adhesión.</p>
+          <span class="producto-precio">$25.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="154" data-nombre="Cinta de Aislar Verze" data-precio="25">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Cinta de Aislar Verze" data-precio="25">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="cinta de aislar negra" data-categoria="abrazadera">
+          <h4>Cinta de Aislar Estándar</h4>
+          <p class="producto-desc">Rollo para reparación de cableado.</p>
+          <span class="producto-precio">$30.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="155" data-nombre="Cinta de Aislar Estándar" data-precio="30">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Cinta de Aislar Estándar" data-precio="30">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="verse parasol" data-categoria="abrazadera">
+          <h4>Parasol Verze para Auto</h4>
+          <p class="producto-desc">Protege el tablero y el interior contra el sol.</p>
+          <span class="producto-precio">$280.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="156" data-nombre="Parasol Verze" data-precio="280">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Parasol Verze" data-precio="280">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="verse cubre volante" data-categoria="abrazadera">
+          <h4>Cubre Volante Verze</h4>
+          <p class="producto-desc">Funda antideslizante para volante de auto.</p>
+          <span class="producto-precio">$230.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="157" data-nombre="Cubre Volante Verze" data-precio="230">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Cubre Volante Verze" data-precio="230">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="cables pasa corriente 600 amp" data-categoria="abrazadera">
+          <h4>Cables Pasa Corriente 600 AMP</h4>
+          <p class="producto-desc">Uso rudo para arranque de emergencia.</p>
+          <span class="producto-precio">$380.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="158" data-nombre="Cables Pasa Corriente 600A" data-precio="380">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Cables Pasa Corriente 600A" data-precio="380">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="aditivo para gasolina akron" data-categoria="aditivo">
+          <h4>Aditivo para Gasolina Akron</h4>
+          <p class="producto-desc">Optimiza la combustión y ahorra combustible.</p>
+          <span class="producto-precio">$45.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="159" data-nombre="Aditivo Gasolina Akron" data-precio="45">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Aditivo Gasolina Akron" data-precio="45">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="ecom vinil iii 250 ml" data-categoria="abrazadera">
+          <h4>ECOM Vinil III 250ml</h4>
+          <p class="producto-desc">Protector y abrillantador para vestiduras y plásticos.</p>
+          <span class="producto-precio">$80.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="160" data-nombre="ECOM Vinil III 250ml" data-precio="80">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="ECOM Vinil III 250ml" data-precio="80">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="roshfrans aditivo para gasolina 250ml" data-categoria="aditivo">
+          <h4>Roshfrans Aditivo Gasolina 250ml</h4>
+          <p class="producto-desc">Limpia inyectores y reduce emisiones.</p>
+          <span class="producto-precio">$40.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="161" data-nombre="Roshfrans Aditivo Gasolina 250ml" data-precio="40">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Roshfrans Aditivo Gasolina 250ml" data-precio="40">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="bardahl aditivo para gasolina 200ml" data-categoria="aditivo">
+          <h4>Bardahl Aditivo Gasolina 200ml</h4>
+          <p class="producto-desc">Mantiene inyectores limpios.</p>
+          <span class="producto-precio">$50.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="162" data-nombre="Aditivo Gasolina Bardahl 200ml" data-precio="50">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Aditivo Gasolina Bardahl 200ml" data-precio="50">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="limpiador de inyectores de boya 475 ml" data-categoria="carboclean">
+          <h4>Limpiador Inyectores de Boya 475ml</h4>
+          <p class="producto-desc">Líquido profesional para laboratorio o boya.</p>
+          <span class="producto-precio">$90.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="163" data-nombre="Limpiador Boya 475ml" data-precio="90">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Limpiador Boya 475ml" data-precio="90">Comprar 💲</button>
+          </div>
+        </div>
+
+        <!-- FILTROS DE CARTUCHO -->
+<div class="producto-card" data-nombre="filtro de aceite de cartucho papel variados" data-categoria="aceite">
+  <h4>Filtro de Aceite Tipo Cartucho</h4>
+  <p class="producto-desc">Elemento filtrante ecológico. *(El modelo varía según el auto y motor)*</p>
+  <span class="producto-precio">$120.00 MXN</span>
+  <div class="producto-acciones">
+    <button class="btn-agregar" data-id="190" data-nombre="Filtro Cartucho" data-precio="120">Seleccionar</button>
+    <button class="btn-comprar-directo" data-nombre="Filtro Cartucho" data-precio="120">Comprar 💲</button>
+    <a href="https://wa.me/526181179495?text=Hola,%20quisiera%20saber%20qué%20filtro%20de%20cartucho%20ocupa%20mi%20auto" target="_blank" class="btn-consultar-auto">¿Cuál ocupa mi auto? 📲</a>
+  </div>
+</div>
+
+<!-- BUJÍAS -->
+<div class="producto-card" data-nombre="bujias cobre platino iridio variadas" data-categoria="abrazadera">
+  <h4>Bujías de Encendido (Cobre / Platino / Iridio)</h4>
+  <p class="producto-desc">Mejora la combustión y arranque. *(La calibración y modelo varían según el auto)*</p>
+  <span class="producto-precio">$45.00 MXN</span>
+  <div class="producto-acciones">
+    <button class="btn-agregar" data-id="191" data-nombre="Bujías de Encendido" data-precio="45">Seleccionar</button>
+    <button class="btn-comprar-directo" data-nombre="Bujías de Encendido" data-precio="45">Comprar 💲</button>
+    <a href="https://wa.me/526181179495?text=Hola,%20quisiera%20saber%20qué%20bujías%20ocupa%20mi%20auto" target="_blank" class="btn-consultar-auto">¿Cuál ocupa mi auto? 📲</a>
+  </div>
+</div>
+
+        <div class="producto-card" data-nombre="pro one aditivo de incremento de octanaje 250 ml" data-categoria="aditivo">
+          <h4>Pro One Elevador de Octanaje 250ml</h4>
+          <p class="producto-desc">Aumenta los octanos de la gasolina.</p>
+          <span class="producto-precio">$45.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="164" data-nombre="Pro One Octanaje 250ml" data-precio="45">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Pro One Octanaje 250ml" data-precio="45">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="gonher aditivo super octano 250 ml" data-categoria="aditivo">
+          <h4>Gonher Súper Octano 250ml</h4>
+          <p class="producto-desc">Mejora la fuerza y encendido del motor.</p>
+          <span class="producto-precio">$50.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="165" data-nombre="Gonher Super Octano 250ml" data-precio="50">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Gonher Super Octano 250ml" data-precio="50">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="blaster protector de servicio pesado frenado de la corrosion" data-categoria="carboclean">
+          <h4>Blaster Protector Anticorrosivo</h4>
+          <p class="producto-desc">Protección pesada contra la corrosión en chasis y piezas.</p>
+          <span class="producto-precio">$170.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="166" data-nombre="Blaster Anticorrosivo" data-precio="170">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Blaster Anticorrosivo" data-precio="170">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="cables pasa corriente 400 amp" data-categoria="abrazadera">
+          <h4>Cables Pasa Corriente 400 AMP</h4>
+          <p class="producto-desc">Cables auxiliares de batería para auto.</p>
+          <span class="producto-precio">$220.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="167" data-nombre="Cables Pasa Corriente 400A" data-precio="220">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Cables Pasa Corriente 400A" data-precio="220">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="limpia parabrisas horizon cualquier pulgada" data-categoria="abrazadera">
+          <h4>Limpia Parabrisas Horizon (Cualquier Pulgada)</h4>
+          <p class="producto-desc">Pluma limpiaparabrisas convencional.</p>
+          <span class="producto-precio">$50.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="168" data-nombre="Limpia Parabrisas Horizon" data-precio="50">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Limpia Parabrisas Horizon" data-precio="50">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="silicon rojo ecom" data-categoria="carboclean">
+          <h4>Silicon Rojo ECOM</h4>
+          <p class="producto-desc">Formador de juntas de alta temperatura.</p>
+          <span class="producto-precio">$50.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="169" data-nombre="Silicon Rojo ECOM" data-precio="50">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Silicon Rojo ECOM" data-precio="50">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="silicon negro y rojo gonher" data-categoria="carboclean">
+          <h4>Silicon Negro/Rojo Gonher</h4>
+          <p class="producto-desc">Sellador de juntas resistente al aceite.</p>
+          <span class="producto-precio">$45.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="170" data-nombre="Silicon Gonher Negro/Rojo" data-precio="45">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Silicon Gonher Negro/Rojo" data-precio="45">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="agua para bateria roshfrans 950 ml" data-categoria="abrazadera">
+          <h4>Agua para Batería Roshfrans 950ml</h4>
+          <p class="producto-desc">Presentación de 1 litro para mantenimiento.</p>
+          <span class="producto-precio">$50.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="171" data-nombre="Agua Bateria Roshfrans 950ml" data-precio="50">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Agua Bateria Roshfrans 950ml" data-precio="50">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="rislone radiador sellador de fugas 325 ml" data-categoria="aditivo">
+          <h4>Rislone Sellador de Radiador 325ml</h4>
+          <p class="producto-desc">Sella pequeñas fugas en el radiador.</p>
+          <span class="producto-precio">$95.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="172" data-nombre="Rislone Sellador Radiador 325ml" data-precio="95">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Rislone Sellador Radiador 325ml" data-precio="95">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="armorall protector 295 ml" data-categoria="abrazadera">
+          <h4>Armor All Protector 295ml</h4>
+          <p class="producto-desc">Brillo y protección para vinil, hule y plástico.</p>
+          <span class="producto-precio">$90.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="173" data-nombre="Armor All 295ml" data-precio="90">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Armor All 295ml" data-precio="90">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="trans x supresor de fugas" data-categoria="aditivo">
+          <h4>Trans-X Supresor de Fugas</h4>
+          <p class="producto-desc">Acondicionador para transmisiones con fuga.</p>
+          <span class="producto-precio">$135.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="174" data-nombre="Trans-X Supresor Fugas" data-precio="135">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Trans-X Supresor Fugas" data-precio="135">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="gonher aflojatodo 500 ml" data-categoria="carboclean">
+          <h4>Gonher Aflojatodo 500ml</h4>
+          <p class="producto-desc">Spray lubricante y penetrante.</p>
+          <span class="producto-precio">$95.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="175" data-nombre="Gonher Aflojatodo 500ml" data-precio="95">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Gonher Aflojatodo 500ml" data-precio="95">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="aromatizante pino pinos" data-categoria="abrazadera">
+          <h4>Aromatizante Pino</h4>
+          <p class="producto-desc">Aromatizante ambiental para auto.</p>
+          <span class="producto-precio">$30.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="176" data-nombre="Aromatizante Pino" data-precio="30">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Aromatizante Pino" data-precio="30">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="zoms aflojatodo 235ml" data-categoria="carboclean">
+          <h4>ZOMS Aflojatodo 235ml</h4>
+          <p class="producto-desc">Presentación pequeña penetrante.</p>
+          <span class="producto-precio">$55.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="177" data-nombre="ZOMS Aflojatodo 235ml" data-precio="55">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="ZOMS Aflojatodo 235ml" data-precio="55">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="roshfrans arrancador para motor" data-categoria="carboclean">
+          <h4>Roshfrans Arrancador de Motor</h4>
+          <p class="producto-desc">Encendido rápido para motores ahogados o en frío.</p>
+          <span class="producto-precio">$75.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="178" data-nombre="Roshfrans Arrancador Motor" data-precio="75">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Roshfrans Arrancador Motor" data-precio="75">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="carboclean prestone limpiador de carburador" data-categoria="carboclean">
+          <h4>Limpiador de Carburador Prestone</h4>
+          <p class="producto-desc">Limpieza profunda de partes mecánicas.</p>
+          <span class="producto-precio">$75.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="179" data-nombre="Carboclean Prestone" data-precio="75">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Carboclean Prestone" data-precio="75">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="crc qd electronic cleaner limpiador de circuitos" data-categoria="carboclean">
+          <h4>CRC QD Electronic Cleaner</h4>
+          <p class="producto-desc">Limpiador de precisión para circuitos electrónicos.</p>
+          <span class="producto-precio">$160.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="180" data-nombre="CRC Electronic Cleaner" data-precio="160">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="CRC Electronic Cleaner" data-precio="160">Comprar 💲</button>
+          </div>
+        </div>
+
+        <!-- ACEITES PARA MOTOS -->
+        <div class="producto-card" data-nombre="aceite para moto repsol 4t 20w50" data-categoria="moto">
+          <h4>Repsol 4T 20W50</h4>
+          <p class="producto-desc">Aceite de alto rendimiento para motores de motocicleta 4T.</p>
+          <span class="producto-precio">$220.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="181" data-nombre="Repsol 4T 20W50" data-precio="220">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Repsol 4T 20W50" data-precio="220">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="aceite para moto bardahl 4t 20w50" data-categoria="moto">
+          <h4>Bardahl 4T 20W50</h4>
+          <p class="producto-desc">Protección y lubricación fluida para motor de moto.</p>
+          <span class="producto-precio">$120.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="182" data-nombre="Bardahl 4T 20W50" data-precio="120">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Bardahl 4T 20W50" data-precio="120">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="aceite para moto raloy 4t 20w50" data-categoria="moto">
+          <h4>Raloy 4T 20W50</h4>
+          <p class="producto-desc">Excelente rendimiento para el uso diario en motocicleta.</p>
+          <span class="producto-precio">$110.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="183" data-nombre="Raloy 4T 20W50" data-precio="110">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Raloy 4T 20W50" data-precio="110">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="aceite para moto roshfrans 4t 20w50" data-categoria="moto">
+          <h4>Roshfrans 4T 20W50</h4>
+          <p class="producto-desc">Protección térmica avanzada para motores 4T.</p>
+          <span class="producto-precio">$140.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="184" data-nombre="Roshfrans 4T 20W50" data-precio="140">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Roshfrans 4T 20W50" data-precio="140">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="aceite para moto motul 4t 15w50" data-categoria="moto">
+          <h4>Motul 4T 15W50</h4>
+          <p class="producto-desc">Formulación prémium para máxima protección del motor.</p>
+          <span class="producto-precio">$200.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="185" data-nombre="Motul 4T 15W50" data-precio="200">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Motul 4T 15W50" data-precio="200">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="aceite para moto motul 4t 20w50" data-categoria="moto">
+          <h4>Motul 4T 20W50</h4>
+          <p class="producto-desc">Lubricación superior para motocicletas de trabajo pesadas.</p>
+          <span class="producto-precio">$200.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="186" data-nombre="Motul 4T 20W50" data-precio="200">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Motul 4T 20W50" data-precio="200">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="aceite para moto roshfrans 2t 250ml" data-categoria="moto">
+          <h4>Roshfrans 2T 250ml</h4>
+          <p class="producto-desc">Mezcla limpia para motores de 2 tiempos.</p>
+          <span class="producto-precio">$35.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="187" data-nombre="Roshfrans 2T 250ml" data-precio="35">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Roshfrans 2T 250ml" data-precio="35">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="aceite para moto bardahl 2t litro" data-categoria="moto">
+          <h4>Bardahl 2T 1 Litro</h4>
+          <p class="producto-desc">Protección contra acumulaciones en motores 2T.</p>
+          <span class="producto-precio">$100.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="188" data-nombre="Bardahl 2T 1L" data-precio="100">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Bardahl 2T 1L" data-precio="100">Comprar 💲</button>
+          </div>
+        </div>
+
+        <div class="producto-card" data-nombre="aceite para moto peak 4t 20w50" data-categoria="moto">
+          <h4>Peak 4T 20W50</h4>
+          <p class="producto-desc">Lubricante resistente para motores de motocicleta 4T.</p>
+          <span class="producto-precio">$100.00 MXN</span>
+          <div class="producto-acciones">
+            <button class="btn-agregar" data-id="189" data-nombre="Peak 4T 20W50" data-precio="100">Seleccionar</button>
+            <button class="btn-comprar-directo" data-nombre="Peak 4T 20W50" data-precio="100">Comprar 💲</button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SECCIÓN PARA AGENDAR CITA DIRECTA -->
+    <section class="seccion-cita">
+      <div class="tarjeta-cita">
+        <h3>¿Necesitas Cambio de Aceite o Mantenimiento? 🛠️</h3>
+        <p>Agenda tu cita directamente con nosotros para atender tu vehículo sin filas ni esperas.</p>
+        <a href="https://wa.me/526181179495?text=Hola,%20quisiera%20agendar%20una%20cita%20para%20un%20servicio%20o%20mantenimiento" target="_blank" class="btn-agendar-principal">
+          Agendar Cita por WhatsApp 📅
+        </a>
+      </div>
+    </section>
+
+    <section class="seccion-faq">
+      <h3>Preguntas Frecuentes</h3>
+      <div class="faq-item">
+        <button class="faq-pregunta">¿Hacen envíos el mismo día en Durango? <span class="faq-icono">+</span></button>
+        <div class="faq-respuesta">
+          <p>Sí, realizamos entregas el mismo día para pedidos confirmados antes de las 2:00 PM dentro de la ciudad de Durango.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-pregunta">¿Manejan precios de mayoreo para talleres? <span class="faq-icono">+</span></button>
+        <div class="faq-respuesta">
+          <p>Contamos con precios y promociones especiales para talleres mecánicos y refaccionarias. Contáctanos por WhatsApp para cotizar.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-pregunta">¿Cuáles son las formas de pago? <span class="faq-icono">+</span></button>
+        <div class="faq-respuesta">
+          <p>Aceptamos pagos en efectivo, transferencias bancarias (SPEI) y pagos directamente al recibir tu producto.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="modal-carrito" class="modal-carrito">
+    <div class="contenido-carrito">
+      <div class="header-carrito">
+        <h3>Tu Carrito de Compras</h3>
+        <button id="btn-cerrar-carrito" class="btn-cerrar">&times;</button>
+      </div>
+      <div id="items-carrito" class="items-carrito">
+        <p class="carrito-vacio">El carrito está vacío.</p>
+      </div>
+      <div class="footer-carrito">
+        <div class="total-carrito">
+          <span>Total:</span>
+          <span id="total-precio">$0.00 MXN</span>
+        </div>
+        <button id="btn-pagar" class="btn-pagar">Proceder al Pago por WhatsApp</button>
+      </div>
+    </div>
+  </div>
+<section class="seccion-bujias">
+  <h3>Tabla de Bujías por Material 🚗⚡</h3>
+  <p class="bujias-intro">Consulta los tipos de bujías disponibles y selecciona la mejor opción para tu vehículo:</p>
+  
+  <div class="contenedor-tabla">
+    <table class="tabla-bujias">
+      <thead>
+        <tr>
+          <th>Tipo de Bujía</th>
+          <th>Características</th>
+          <th>Precio Estimado</th>
+          <th>Consulta / Pedido</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Bujía de Cobre</strong></td>
+          <td>Excelente conductividad básica, ideal para motores tradicionales.</td>
+          <td><span class="precio-tabla">$45.00 MXN c/u</span></td>
+          <td>
+            <a href="https://wa.me/526181179495?text=Hola,%20quisiera%20comprar%20buj%C3%ADas%20de%20cobre" target="_blank" class="btn-tabla-wa">Consultar 📲</a>
+          </td>
+        </tr>
+        <tr>
+          <td><strong>Bujía de Platino</strong></td>
+          <td>Mayor durabilidad y resistencia al desgaste térmico.</td>
+          <td><span class="precio-tabla">$90.00 MXN c/u</span></td>
+          <td>
+            <a href="https://wa.me/526181179495?text=Hola,%20quisiera%20comprar%20buj%C3%ADas%20de%20platino" target="_blank" class="btn-tabla-wa">Consultar 📲</a>
+          </td>
+        </tr>
+        <tr>
+          <td><strong>Bujía de Iridio</strong></td>
+          <td>Máxima tecnología, mayor chispa y vida útil prolongada.</td>
+          <td><span class="precio-tabla-varies">Varía según vehículo</span></td>
+          <td>
+            <a href="https://wa.me/526181179495?text=Hola,%20quisiera%20cotizar%20buj%C3%ADas%20de%20iridio%20para%20mi%20auto" target="_blank" class="btn-tabla-wa">Cotizar mi Auto 📲</a>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+  <footer>
+    <div class="footer-contenido">
+      <div class="footer-info">
+        <h4>Contacto y Ubicación</h4>
+        <address>
+          <div class="contacto-item">
+            <img src="GMAILL.png" alt="Gmail" class="icono-contacto">
+            <p><strong>Escríbenos a nuestro Gmail:</strong> 
+              <a href="mailto:Akron445@gmail.com?subject=Consulta%20G%20y%20C">Akron445@gmail.com</a>
+            </p>
+          </div>
+
+          <div class="contacto-item">
+            <img src="WHATSAPPP.png" alt="WhatsApp" class="icono-contacto">
+            <p><strong>Mi WhatsApp:</strong> 
+              <a href="https://wa.me/526181179495?text=Hola,%20quisiera%20consultar%20sobre%20un%20producto" target="_blank">Enviar mensaje a 618 117 9495</a>
+            </p>
+          </div>
+
+          <div class="contacto-item">
+            <p><strong>Dónde nos ubicamos:</strong> 
+              <a href="https://maps.google.com/?q=Fracc.+Benito+Juarez+col+fernando+montes+de+oca+315+Durango" target="_blank">
+                Col. Fernando Montes de Oca 315, Fracc. Benito Juárez, C.P. 34167
+              </a>
+            </p>
+          </div>
+        </address>
+      </div>
+    </div>
+    <div class="footer-copy">
+      <p>G y C © 2026 - Aceites y Lubricantes</p>
+    </div>
+  </footer>
+
+  <script src="ACYL.js"></script>
+</body>
+<div id="modal-perfil" class="modal-perfil">
+  <div class="contenido-perfil">
+    <div class="header-perfil">
+      <h3>Mi Cuenta 👤</h3>
+      <button id="btn-cerrar-perfil" class="btn-cerrar">&times;</button>
+    </div>
+    
+    <div class="body-perfil">
+      <div class="tarjeta-usuario-info">
+        <p><strong>Usuario:</strong> <span id="perfil-nombre">-</span></p>
+        <p><strong>Correo:</strong> <span id="perfil-correo">-</span></p>
+      </div>
+
+      <h4>Mis Compras e Historial 🛒</h4>
+      <div id="lista-compras-historial" class="lista-compras-historial">
+        <!-- Se llena dinámicamente con JS -->
+      </div>
+    </div>
+
+    <div class="footer-perfil">
+      <button id="btn-cerrar-sesion-perfil" class="btn-cerrar-sesion">Cerrar Sesión 🚪</button>
+    </div>
+  </div>
+</div>
+
+<div id="contenedor-toast" class="contenedor-toast"></div>
+</html>
